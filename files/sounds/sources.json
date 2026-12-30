@@ -1,0 +1,64 @@
+{
+ "adhan": [
+  {
+   "n": "الحرم المكي",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Makkah.mp3"
+  },
+  {
+   "n": "مشاري العفاسي",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Mishary%20Alafasi.mp3"
+  },
+  {
+   "n": "منصور الزهراني",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Mansoor%20Az-Zahrani.mp3"
+  },
+  {
+   "n": "محمد رفعت",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Mohammad%20Ref3at.mp3"
+  },
+  {
+   "n": "ناصر القطامي",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Nasser%20Alqatami.mp3"
+  },
+  {
+   "n": "عبد الباسط",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Abed%20Albase6.mp3"
+  },
+  {
+   "n": "Hamdan Almalki",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Hamdan%20Almalki.mp3"
+  },
+  {
+   "n": "Hamad Deghreri",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Hamad%20Deghreri.mp3"
+  },
+  {
+   "n": "Majed Al-hamathani",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Majed%20Al-hamathani.mp3"
+  },
+  {
+   "n": "Ibrahim Al-Arkani",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Ibrahim%20Al-Arkani.mp3"
+  },
+  {
+   "n": "Mohammad Almenshawy",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Mohammad%20Almenshawy.mp3"
+  },
+  {
+   "n": "Suhaib Khatba",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Suhaib%20Khatba.mp3"
+  },
+  {
+   "n": "Ahmad Nuyne3",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Ahmad%20Nuyne3.mp3"
+  }
+ ],
+ "adhan_fajr": [
+  {
+   "n": "Malek Chebae (فجر)",
+   "u": "https://raw.githubusercontent.com/abodehq/Athan-MP3/master/Sounds/Athan%20Al-fajer%20-%20Malek%20chebae.mp3"
+  }
+ ],
+ "iqama": "",
+ "dua_after_adhan": ""
+}
